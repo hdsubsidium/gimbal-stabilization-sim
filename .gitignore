@@ -1,0 +1,6 @@
+build/
+demo/
+*.o
+*.d
+*.csv
+.DS_Store
